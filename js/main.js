@@ -71,6 +71,12 @@
   });
   lb.addEventListener('click', function () { lb.close(); });
 
+  /* ---- Videos: uno a la vez, sin reproducción automática ---- */
+  var vids = $$('.vcard video');
+  vids.forEach(function (v) {
+    v.addEventListener('play', function () { vids.forEach(function (o) { if (o !== v) o.pause(); }); });
+  });
+
   /* ---- Animaciones al desplazarse ---- */
   var header = $('.header'), bar = $('.progress');
   var par = reduce ? [] : $$('[data-parallax]');

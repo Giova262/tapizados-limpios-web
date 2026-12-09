@@ -18,11 +18,8 @@ Abrir http://localhost:8080
 - `tools/optimize-images.py` — regenera `assets/img/` (`pip install pillow pillow-heif`)
 - `_headers` — caché y seguridad para Cloudflare Pages
 
-## Video (pendiente: el cliente lo enviará)
-No hay sección de video hasta recibir el archivo. Cuando llegue:
-1. Comprimirlo (MP4 H.264, ~720p, idealmente < 10 MB) y guardarlo en `assets/video/` junto con una imagen de portada (`poster`).
-2. En `index.html`, entre la galería y `<dialog class="lightbox">`, agregar una `<section class="section">` con el mismo `sec-head` de las demás, y dentro `<video controls preload="none" playsinline poster="assets/video/portada.webp" width="…" height="…"><source src="assets/video/nombre.mp4" type="video/mp4"></video>`.
-3. `_headers` no tiene CSP, así que no requiere cambios; `/assets/*` ya se cachea.
+## Videos
+Originales en `assets/video1.MOV` y `assets/video2.MOV` (no se modifican). Versiones web en `assets/video/trabajo-1.mp4` y `trabajo-2.mp4` (H.264 + AAC, 720x1280, `faststart`) y portadas en `assets/img/video-N-poster.webp`. Los `<video>` usan `preload="none"`: no se descargan ni se reproducen hasta que la persona pulsa play. Se regeneran con `tools/optimize-videos.sh` (requiere ffmpeg).
 
 ## Pendientes antes de publicar
 - Completar `js/config.js`.
