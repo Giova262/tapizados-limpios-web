@@ -3,23 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tapizados Limpios · Limpieza profesional de tapizados (DEMO)</title>
-  <meta name="description" content="Limpieza profesional de sillones, colchones, sillas, alfombras e interiores de vehículos. Versión de demostración.">
-  <meta name="theme-color" content="#0B2A4A">
-  <meta name="robots" content="noindex, nofollow">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/img/hero.svg">
+  <title>Tapizados Limpios · Limpieza textil, sellado textil y sanitización</title>
+  <meta name="description" content="Tapizados Limpios: renovando espacios. Limpieza textil con inyección y extracción, sellado textil y sanitización y fumigación para tu hogar, empresa o institución.">
+  <meta name="theme-color" content="#0B0B0C">
+  <!-- Al conocer el dominio definitivo: agregar <link rel="canonical"> y usar URL absoluta en og:image -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:site_name" content="Tapizados Limpios">
+  <meta property="og:title" content="Tapizados Limpios · Renovando espacios">
+  <meta property="og:description" content="Limpieza textil, sellado textil y sanitización y fumigación para tu hogar, empresa o institución.">
+  <meta property="og:image" content="assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" as="image" href="assets/img/limpieza-textil-1100.webp" imagesrcset="assets/img/limpieza-textil-640.webp 640w, assets/img/limpieza-textil-1100.webp 1100w" imagesizes="(min-width: 62em) 40vw, 90vw">
   <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LocalBusiness","name":"Tapizados Limpios","slogan":"Renovando espacios","description":"Limpieza textil, sellado textil y sanitización y fumigación para hogares, empresas e instituciones."}
+  </script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
-  <div class="demo-bar" role="note">Versión de demostración · Datos, textos e imágenes de ejemplo</div>
+  <div class="progress" aria-hidden="true"></div>
 
   <header class="header" id="top">
     <div class="container header__in">
-      <a class="logo" href="#inicio" aria-label="Tapizados Limpios, inicio">
-        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B2A4A"/><path d="M9 25c0-4 2-6 5-6h12c3 0 5 2 5 6v5H9z" fill="#7FB5DA"/><rect x="6" y="20" width="6" height="10" rx="3" fill="#BFE0F3"/><rect x="28" y="20" width="6" height="10" rx="3" fill="#BFE0F3"/><path d="M28 5l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z" fill="#2DD4BF"/></svg>
-        <span class="logo__txt"><strong>Tapizados</strong> Limpios</span>
+      <a class="brand" href="#inicio" aria-label="Tapizados Limpios, ir al inicio">
+        <img class="brand__logo" src="assets/img/logo-96.webp" srcset="assets/img/logo-96.webp 1x, assets/img/logo-256.webp 2.6x" width="52" height="52" alt="">
+        <span class="brand__txt"><strong>Tapizados Limpios</strong><small>Renovando espacios</small></span>
       </a>
       <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
       <nav class="nav" id="nav" aria-label="Principal">
@@ -27,106 +38,226 @@
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#servicios">Servicios</a></li>
           <li><a href="#nosotros">Nosotros</a></li>
-          <li><a href="#trabajos">Trabajos realizados</a></li>
+          <li><a href="#galeria">Trabajos</a></li>
+          <li><a href="#faq">Preguntas</a></li>
           <li><a href="#contacto">Contacto</a></li>
         </ul>
-        <a class="btn btn--wa nav__cta" data-wa href="#" target="_blank" rel="noopener">
-          <svg class="ico" data-icon="whatsapp"></svg> Pedir presupuesto
-        </a>
+        <a class="btn btn--gold nav__cta" data-cta href="#contacto">Solicitar presupuesto</a>
       </nav>
     </div>
   </header>
 
   <main id="contenido">
-    <section class="hero" id="inicio">
-      <img class="hero__img" src="assets/img/hero.svg" alt="Sillón limpio en un living luminoso (imagen ilustrativa)" fetchpriority="high">
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true"></div>
       <div class="container hero__in">
-        <p class="eyebrow reveal">Limpieza profesional de tapizados</p>
-        <h1 class="reveal">Devolvemos la frescura y limpieza a tus espacios</h1>
-        <p class="hero__sub reveal">Servicio profesional de limpieza de tapizados para que tus sillones, colchones y muebles vuelvan a lucir como nuevos.</p>
-        <div class="hero__btns reveal">
-          <a class="btn btn--primary" data-wa href="#" target="_blank" rel="noopener">Solicitar presupuesto</a>
-          <a class="btn btn--ghost" href="#servicios">Conocer nuestros servicios</a>
+        <div class="hero__copy">
+          <p class="eyebrow hero-anim" style="--d:.1s">Limpieza textil · Sellado · Sanitización</p>
+          <h1 id="hero-title" class="hero-anim" style="--d:.25s">Renovando <em>espacios</em></h1>
+          <p class="hero__sub hero-anim" style="--d:.45s">Conoce nuestros servicios exclusivos para cuidar tu hogar, empresa o institución.</p>
+          <div class="hero__btns hero-anim" style="--d:.65s">
+            <a class="btn btn--gold" data-cta href="#contacto">Solicitar presupuesto</a>
+            <a class="btn btn--line" href="#servicios">Conocer los servicios</a>
+          </div>
+          <ul class="hero__tags hero-anim" style="--d:.85s">
+            <li>Hogares</li><li>Empresas</li><li>Instituciones</li>
+          </ul>
         </div>
-        <ul class="hero__chips reveal">
-          <li>Sillones</li><li>Colchones</li><li>Alfombras</li><li>Vehículos</li>
+        <div class="hero__media hero-anim" style="--d:.4s">
+          <div class="hero__frame">
+            <img src="assets/img/limpieza-textil-1100.webp" srcset="assets/img/limpieza-textil-640.webp 640w, assets/img/limpieza-textil-1100.webp 1100w" sizes="(min-width: 62em) 40vw, 90vw" width="1100" height="1933" alt="Técnico de Tapizados Limpios realizando limpieza de un sillón con máquina de inyección y extracción" fetchpriority="high">
+          </div>
+          <img class="hero__badge" src="assets/img/logo-256.webp" width="256" height="256" alt="" aria-hidden="true">
+        </div>
+      </div>
+      <a class="hero__scroll" href="#servicios" aria-label="Ir a servicios"><span></span></a>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios" aria-labelledby="serv-title">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Servicios</p>
+          <h2 id="serv-title">Tres servicios para cuidar tus espacios</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </header>
+
+        <article class="service" id="limpieza-textil">
+          <div class="service__media reveal reveal--left">
+            <img src="assets/img/limpieza-textil-1100.webp" srcset="assets/img/limpieza-textil-640.webp 640w, assets/img/limpieza-textil-1100.webp 1100w" sizes="(min-width: 62em) 44vw, 92vw" width="1100" height="1933" loading="lazy" alt="Limpieza de un tapizado gris con máquina de inyección y extracción; se aprecia la franja ya limpia" style="object-position:50% 62%" data-parallax="0.025">
+          </div>
+          <div class="service__body reveal">
+            <span class="service__num" aria-hidden="true">01</span>
+            <h3>Limpieza textil</h3>
+            <p>Contamos con técnicos capacitados, amplia experiencia, máquinas de inyección y extracción junto a productos de primera calidad para lograr los mejores resultados.</p>
+            <p>Nuestro proceso elimina manchas, suciedad, ácaros, bacterias y malos olores.</p>
+            <ul class="chips">
+              <li>Manchas</li><li>Suciedad</li><li>Ácaros</li><li>Bacterias</li><li>Malos olores</li>
+            </ul>
+            <a class="btn btn--dark" data-cta href="#contacto">Pedir presupuesto de limpieza</a>
+          </div>
+        </article>
+
+        <article class="service service--rev" id="sellado-textil">
+          <div class="service__media service__media--trio reveal reveal--right">
+            <img class="t1" src="assets/img/sellado-textil-1-1100.webp" srcset="assets/img/sellado-textil-1-640.webp 640w, assets/img/sellado-textil-1-1100.webp 1100w" sizes="(min-width: 62em) 44vw, 92vw" width="1100" height="1467" loading="lazy" alt="Gotas de agua sobre un tapizado tejido gris: el líquido se mantiene sobre la superficie sin penetrar" data-parallax="0.025">
+            <img class="t2" src="assets/img/sellado-textil-2-640.webp" width="640" height="853" loading="lazy" alt="Gota de líquido ámbar sobre una tela clara, sin ser absorbida">
+            <img class="t3" src="assets/img/sellado-textil-3-640.webp" width="640" height="853" loading="lazy" alt="Gota de líquido dorado sobre un tejido de trama gruesa, sin ser absorbida">
+          </div>
+          <div class="service__body reveal">
+            <span class="service__num" aria-hidden="true">02</span>
+            <h3>Sellado textil</h3>
+            <p>Nuestro proceso de avanzada tecnología impermeabiliza el tejido para evitar manchas y el crecimiento de ácaros que causan alergias y malos olores, extendiendo la vida útil del tapizado sin modificar su textura ni su color.</p>
+            <ul class="features">
+              <li><b>Protección del tejido</b><span>Impermeabiliza la superficie.</span></li>
+              <li><b>Prevención de manchas</b><span>Los líquidos no penetran con facilidad.</span></li>
+              <li><b>Conservación del tapizado</b><span>Sin cambiar su textura ni su color.</span></li>
+              <li><b>Mayor vida útil</b><span>Ayuda a que tu tapizado dure más.</span></li>
+            </ul>
+            <a class="btn btn--dark" data-cta href="#contacto">Pedir presupuesto de sellado</a>
+          </div>
+        </article>
+
+        <article class="service" id="sanitizacion">
+          <div class="service__media service__media--duo reveal reveal--left">
+            <img class="d1" src="assets/img/fumigacion-1-1100.webp" srcset="assets/img/fumigacion-1-640.webp 640w, assets/img/fumigacion-1-1100.webp 1100w" sizes="(min-width: 62em) 30vw, 60vw" width="1100" height="1913" loading="lazy" alt="Técnico aplicando un producto con equipo de pulverización sobre un cerco verde en una galería exterior" style="object-position:40% 40%" data-parallax="0.025">
+            <img class="d2" src="assets/img/fumigacion-2-1100.webp" srcset="assets/img/fumigacion-2-640.webp 640w, assets/img/fumigacion-2-1100.webp 1100w" sizes="(min-width: 62em) 30vw, 60vw" width="1100" height="1899" loading="lazy" alt="Técnico aplicando un producto con equipo de pulverización sobre el césped junto a una pileta" style="object-position:40% 55%">
+          </div>
+          <div class="service__body reveal">
+            <span class="service__num" aria-hidden="true">03</span>
+            <h3>Sanitización y fumigación</h3>
+            <p>Nuestro sistema de sanitización y fumigación controla las plagas que invaden tus espacios. Con tecnología electrostática llegamos a los puntos más difíciles y, mediante productos descritos como amigables con mascotas y niños, buscamos lograr los mejores resultados frente a bacterias, virus ambientales y todo tipo de plagas.</p>
+            <ul class="chips">
+              <li>Tecnología electrostática</li><li>Puntos de difícil acceso</li><li>Hogares, empresas e instituciones</li>
+            </ul>
+            <a class="btn btn--dark" data-cta href="#contacto">Pedir presupuesto de sanitización</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section class="section section--dark" id="beneficios" aria-labelledby="ben-title">
+      <div class="container">
+        <header class="sec-head sec-head--light reveal">
+          <p class="eyebrow">Por qué elegirnos</p>
+          <h2 id="ben-title">El cuidado que tu espacio merece</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </header>
+        <div class="grid grid--benefits">
+          <div class="benefit reveal" style="--i:0"><span class="benefit__n">I</span><h3>Técnicos capacitados</h3><p>Personal formado para trabajar cada tipo de tapizado y de espacio.</p></div>
+          <div class="benefit reveal" style="--i:1"><span class="benefit__n">II</span><h3>Equipamiento profesional</h3><p>Máquinas de inyección y extracción, y tecnología electrostática para sanitizar.</p></div>
+          <div class="benefit reveal" style="--i:2"><span class="benefit__n">III</span><h3>Productos de primera calidad</h3><p>Seleccionados para lograr los mejores resultados en cada superficie.</p></div>
+          <div class="benefit reveal" style="--i:3"><span class="benefit__n">IV</span><h3>Cuidado del tejido</h3><p>El sellado protege sin modificar la textura ni el color del tapizado.</p></div>
+          <div class="benefit reveal" style="--i:4"><span class="benefit__n">V</span><h3>Atención personalizada</h3><p>Escuchamos lo que necesitás y te asesoramos para cada caso.</p></div>
+          <div class="benefit reveal" style="--i:5"><span class="benefit__n">VI</span><h3>Hogar, empresa o institución</h3><p>Servicios pensados para espacios particulares y profesionales.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="section" id="nosotros" aria-labelledby="nos-title">
+      <div class="container about">
+        <div class="about__logo reveal">
+          <img src="assets/img/logo-512.webp" width="512" height="512" loading="lazy" alt="Logotipo de Tapizados Limpios: letras TL en blanco sobre fondo negro con aro dorado">
+        </div>
+        <div class="about__txt reveal">
+          <p class="eyebrow">Nosotros</p>
+          <h2 id="nos-title">Renovando espacios, con detalle</h2>
+          <p>En Tapizados Limpios nos dedicamos al cuidado de los espacios donde vivís y trabajás. Combinamos limpieza textil, sellado textil y sanitización y fumigación para que hogares, empresas e instituciones se sientan frescos, cuidados y protegidos.</p>
+          <p>Trabajamos con atención personalizada: escuchamos qué necesitás y te proponemos el servicio adecuado para cada caso.</p>
+          <ul class="ticks">
+            <li>Limpieza textil</li><li>Sellado textil</li><li>Sanitización y fumigación</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="section section--cream" id="galeria" aria-labelledby="gal-title">
+      <div class="container">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Trabajos realizados</p>
+          <h2 id="gal-title">Nuestro trabajo, en imágenes</h2>
+          <span class="rule" aria-hidden="true"></span>
+          <p>Fotografías reales de nuestros servicios. Tocá una imagen para verla en grande.</p>
+        </header>
+        <ul class="gallery" id="gallery">
+          <li class="reveal" style="--i:0"><button type="button" data-full="assets/img/limpieza-textil-1100.webp" data-alt="Limpieza de un tapizado gris con máquina de inyección y extracción"><img src="assets/img/limpieza-textil-640.webp" width="640" height="1124" loading="lazy" alt="Limpieza de un tapizado gris con máquina de inyección y extracción"><span>Limpieza textil</span></button></li>
+          <li class="reveal" style="--i:1"><button type="button" data-full="assets/img/sellado-textil-1-1100.webp" data-alt="Gotas de agua sobre un tapizado gris sellado"><img src="assets/img/sellado-textil-1-640.webp" width="640" height="853" loading="lazy" alt="Gotas de agua sobre un tapizado gris sellado"><span>Sellado textil</span></button></li>
+          <li class="reveal" style="--i:2"><button type="button" data-full="assets/img/fumigacion-1-1100.webp" data-alt="Aplicación de sanitización y fumigación sobre un cerco verde"><img src="assets/img/fumigacion-1-640.webp" width="640" height="1113" loading="lazy" alt="Aplicación de sanitización y fumigación sobre un cerco verde"><span>Sanitización y fumigación</span></button></li>
+          <li class="reveal" style="--i:3"><button type="button" data-full="assets/img/sellado-textil-2-1100.webp" data-alt="Gota ámbar sobre tela clara sellada"><img src="assets/img/sellado-textil-2-640.webp" width="640" height="853" loading="lazy" alt="Gota ámbar sobre tela clara sellada"><span>Sellado textil</span></button></li>
+          <li class="reveal" style="--i:4"><button type="button" data-full="assets/img/fumigacion-2-1100.webp" data-alt="Aplicación de sanitización y fumigación en el jardín junto a una pileta"><img src="assets/img/fumigacion-2-640.webp" width="640" height="1105" loading="lazy" alt="Aplicación de sanitización y fumigación en el jardín junto a una pileta"><span>Sanitización y fumigación</span></button></li>
+          <li class="reveal" style="--i:5"><button type="button" data-full="assets/img/sellado-textil-3-1100.webp" data-alt="Gota dorada sobre un tejido de trama gruesa sellado"><img src="assets/img/sellado-textil-3-640.webp" width="640" height="853" loading="lazy" alt="Gota dorada sobre un tejido de trama gruesa sellado"><span>Sellado textil</span></button></li>
         </ul>
       </div>
     </section>
 
-    <section class="section" id="servicios">
+    <dialog class="lightbox" id="lightbox" aria-label="Imagen ampliada">
+      <button class="lightbox__close" type="button" aria-label="Cerrar">&times;</button>
+      <img alt="">
+    </dialog>
+
+    <!-- PROCESO -->
+    <section class="section" id="como-pedir" aria-labelledby="proc-title">
       <div class="container">
-        <header class="sec-head reveal"><p class="eyebrow">Servicios</p><h2>Cuidamos cada superficie</h2><p>Elegí el servicio que necesitás. Las imágenes son ilustrativas.</p></header>
-        <div class="grid grid--services" id="services"></div>
+        <header class="sec-head reveal">
+          <p class="eyebrow">Cómo solicitar tu servicio</p>
+          <h2 id="proc-title">Simple y sin compromiso</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </header>
+        <ol class="steps">
+          <li class="reveal" style="--i:0"><span>1</span><h3>Contanos qué necesitás</h3><p>Indicanos el servicio y el tipo de espacio o tapizado.</p></li>
+          <li class="reveal" style="--i:1"><span>2</span><h3>Recibí tu presupuesto</h3><p>Te respondemos con una propuesta acorde a tu caso.</p></li>
+          <li class="reveal" style="--i:2"><span>3</span><h3>Coordinamos el servicio</h3><p>Acordamos juntos cómo y cuándo realizarlo.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="section section--tint" id="beneficios">
-      <div class="container">
-        <header class="sec-head reveal"><p class="eyebrow">Por qué elegirnos</p><h2>Limpieza que se nota</h2></header>
-        <div class="grid grid--benefits" id="benefits"></div>
-      </div>
-    </section>
-
-    <section class="section" id="trabajos">
-      <div class="container">
-        <header class="sec-head reveal"><p class="eyebrow">Trabajos realizados</p><h2>Antes y después</h2>
-          <p>Deslizá para comparar. <strong>Imágenes ilustrativas: no son trabajos reales del negocio.</strong></p></header>
-        <div class="grid grid--compare" id="compare"></div>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="nosotros">
-      <div class="container about">
-        <div class="about__img reveal"><img src="assets/img/nosotros.svg" alt="Ilustración demostrativa de muebles limpios" loading="lazy" width="1200" height="800"></div>
-        <div class="about__txt reveal">
-          <p class="eyebrow">Nosotros</p>
-          <h2 id="about-title"></h2>
-          <div id="about-text"></div>
-          <ul class="ticks" id="about-points"></ul>
-          <p class="note">Texto de presentación ficticio, pendiente de reemplazo.</p>
+    <!-- FAQ -->
+    <section class="section section--cream" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2 id="faq-title">Resolvemos tus dudas</h2>
+          <span class="rule" aria-hidden="true"></span>
+        </header>
+        <div class="faq reveal">
+          <details><summary>¿Qué servicios ofrecen?</summary><p>Limpieza textil, sellado textil y sanitización y fumigación, para hogares, empresas e instituciones.</p></details>
+          <details><summary>¿Qué es el sellado textil?</summary><p>Es un proceso que impermeabiliza el tejido para evitar manchas y el crecimiento de ácaros que causan alergias y malos olores, extendiendo la vida útil del tapizado sin modificar su textura ni su color.</p></details>
+          <details><summary>¿Cómo trabaja la limpieza textil?</summary><p>Utilizamos máquinas de inyección y extracción junto a productos de primera calidad. El proceso elimina manchas, suciedad, ácaros, bacterias y malos olores.</p></details>
+          <details><summary>¿Cuánto cuesta el servicio?</summary><p>El valor depende del servicio, del tipo de tapizado o espacio y de su tamaño. Solicitá tu presupuesto y te responderemos con una propuesta para tu caso.</p></details>
+          <details><summary>¿Cuánto demora el servicio y el secado?</summary><p>Los tiempos varían según el trabajo y el material. Te los informamos al enviarte el presupuesto.</p></details>
+          <details><summary>¿Cómo puedo solicitar un presupuesto?</summary><p>Completá el formulario de contacto o escribinos por los canales de la sección Contacto.</p></details>
         </div>
       </div>
     </section>
 
-    <section class="section" id="opiniones">
-      <div class="container">
-        <header class="sec-head reveal"><p class="eyebrow">Opiniones</p><h2>Lo que dicen los clientes</h2>
-          <p><strong>Ejemplos demostrativos:</strong> se reemplazarán por opiniones reales.</p></header>
-        <div class="grid grid--testi" id="testimonials"></div>
-      </div>
-    </section>
-
-    <section class="section section--tint" id="faq">
-      <div class="container container--narrow">
-        <header class="sec-head reveal"><p class="eyebrow">Preguntas frecuentes</p><h2>Resolvemos tus dudas</h2></header>
-        <div class="faq" id="faqs"></div>
-      </div>
-    </section>
-
-    <section class="section contact" id="contacto">
+    <!-- CONTACTO -->
+    <section class="section contact" id="contacto" aria-labelledby="con-title">
       <div class="container contact__in">
         <div class="contact__info reveal">
-          <p class="eyebrow eyebrow--light">Contacto</p>
-          <h2>Pedí tu presupuesto sin compromiso</h2>
-          <p>Enviános fotos por WhatsApp y te respondemos a la brevedad.</p>
-          <a class="btn btn--wa" data-wa href="#" target="_blank" rel="noopener"><svg class="ico" data-icon="whatsapp"></svg> Escribir por WhatsApp</a>
-          <ul class="info">
-            <li><svg class="ico" data-icon="phone"></svg><span><small>Teléfono (demo)</small><a data-bind="phone" data-href="tel"></a></span></li>
-            <li><svg class="ico" data-icon="mail"></svg><span><small>Correo (demo)</small><a data-bind="email" data-href="mailto"></a></span></li>
-            <li><svg class="ico" data-icon="pin"></svg><span><small>Cobertura (ejemplo)</small><b data-bind="area"></b></span></li>
-            <li><svg class="ico" data-icon="clock"></svg><span><small>Horarios (ejemplo)</small><b data-bind="hours"></b></span></li>
-          </ul>
+          <p class="eyebrow">Contacto</p>
+          <h2 id="con-title">Solicitá tu presupuesto</h2>
+          <p>Contanos qué necesitás y te respondemos con una propuesta para tu hogar, empresa o institución.</p>
+          <a class="btn btn--wa" id="wa-btn" href="#" target="_blank" rel="noopener" hidden>Escribir por WhatsApp</a>
+          <ul class="info" id="info"></ul>
+          <div class="social" id="social"></div>
         </div>
         <form class="form reveal" id="form" novalidate>
-          <p class="form__demo">Formulario de demostración: aún no envía información.</p>
+          <h3>Formulario de presupuesto</h3>
+          <p class="form__notice" id="form-notice" role="note">El envío del formulario todavía no está activo: por ahora no se envía ningún mensaje.</p>
           <label>Nombre<input name="nombre" autocomplete="name" required></label>
-          <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></label>
-          <label>Servicio
-            <select name="servicio" id="f-service"></select>
+          <label>Teléfono o correo<input name="contacto" autocomplete="tel" required></label>
+          <label>Servicio de interés
+            <select name="servicio">
+              <option value="">Seleccioná una opción</option>
+              <option>Limpieza textil</option><option>Sellado textil</option><option>Sanitización y fumigación</option><option>Más de un servicio</option>
+            </select>
           </label>
-          <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Contanos qué querés limpiar"></textarea></label>
-          <button class="btn btn--primary" type="submit">Solicitar presupuesto</button>
+          <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Contanos qué querés limpiar, sellar o sanitizar"></textarea></label>
+          <button class="btn btn--gold" type="submit">Solicitar presupuesto</button>
           <p class="form__msg" id="form-msg" role="status" aria-live="polite"></p>
         </form>
       </div>
@@ -136,24 +267,22 @@
   <footer class="footer">
     <div class="container footer__in">
       <div>
-        <a class="logo logo--light" href="#inicio"><span class="logo__txt"><strong>Tapizados</strong> Limpios</span></a>
-        <p>Limpieza profesional de tapizados. Versión de demostración.</p>
-        <div class="social" id="social"></div>
-        <p class="small">Redes sociales ficticias (demo).</p>
+        <a class="brand brand--light" href="#inicio"><img class="brand__logo" src="assets/img/logo-96.webp" width="52" height="52" alt=""><span class="brand__txt"><strong>Tapizados Limpios</strong><small>Renovando espacios</small></span></a>
+        <p>Limpieza textil, sellado textil y sanitización y fumigación.</p>
       </div>
       <nav aria-label="Pie de página"><h3>Navegación</h3>
-        <ul><li><a href="#inicio">Inicio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#trabajos">Trabajos realizados</a></li><li><a href="#contacto">Contacto</a></li></ul>
+        <ul><li><a href="#inicio">Inicio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#galeria">Trabajos</a></li><li><a href="#faq">Preguntas</a></li><li><a href="#contacto">Contacto</a></li></ul>
       </nav>
-      <div><h3>Contacto (demo)</h3>
-        <ul><li data-bind="phone"></li><li data-bind="email"></li><li data-bind="area"></li></ul>
+      <div><h3>Servicios</h3>
+        <ul><li><a href="#limpieza-textil">Limpieza textil</a></li><li><a href="#sellado-textil">Sellado textil</a></li><li><a href="#sanitizacion">Sanitización y fumigación</a></li></ul>
+        <div class="social" id="social-footer"></div>
       </div>
     </div>
-    <div class="footer__bar">© <span id="year"></span> Tapizados Limpios · Sitio de demostración, no publicado</div>
+    <div class="footer__bar">© <span id="year"></span> Tapizados Limpios · Todos los derechos reservados</div>
   </footer>
 
-  <a class="wa-float" data-wa href="#" target="_blank" rel="noopener" aria-label="Solicitar presupuesto por WhatsApp"><svg class="ico" data-icon="whatsapp"></svg></a>
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" hidden></a>
 
-  <noscript><p style="padding:1rem;text-align:center">Activá JavaScript para ver los servicios y el contenido dinámico.</p></noscript>
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
 </body>
