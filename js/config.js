@@ -8,7 +8,7 @@ window.SITE = {
     whatsappMessage: 'Hola, quisiera solicitar un presupuesto.',
     phone: '+54 9 11 2370-1576',
     email: 'Tapizadoslimpios2019@gmail.com',
-    area: '',
+    area: 'Todo CABA y GBA',
     hours: ''
   },
 

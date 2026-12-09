@@ -50,6 +50,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 .brand__txt{display:grid;line-height:1.15}
 .brand__txt strong{font-family:var(--serif);font-size:1.1rem;font-weight:600;letter-spacing:.02em}
 .brand__txt small{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-l)}
+.header__ig{margin-left:auto;display:inline-flex;align-items:center;gap:.5rem;height:2.6rem;min-width:2.6rem;justify-content:center;border:1px solid rgba(201,162,75,.6);border-radius:2rem;color:var(--gold-l);text-decoration:none;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;transition:background .25s,color .25s}
+.header__ig:hover,.header__ig:focus-visible{background:var(--gold);color:#000}
+.header__ig svg{width:1.3rem;height:1.3rem}
+.header__ig span{display:none}
 .burger{width:3rem;height:3rem;border:0;background:none;display:grid;place-content:center;gap:5px;cursor:pointer}
 .burger span{width:24px;height:2px;background:var(--gold-l);transition:transform .3s,opacity .3s}
 .burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
@@ -231,6 +235,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media (min-width:62em){
   :root{--hh:5rem}
   .burger{display:none}
+  .header__ig{order:1;margin-left:.75rem;padding:0 1rem}
+  .header__ig span{display:inline}
+  .nav{margin-left:auto}
   .nav{position:static;height:auto;flex-direction:row;align-items:center;gap:1.25rem;padding:0;background:none;opacity:1;visibility:visible;pointer-events:auto;overflow:visible}
   .nav ul{display:flex}
   .nav li a{font-family:var(--sans);font-size:.88rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:.6rem .75rem;border:0;color:#E8E4D8;position:relative}
