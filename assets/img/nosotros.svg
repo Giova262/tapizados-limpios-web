@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Ilustración demostrativa de equipo de limpieza" preserveAspectRatio="xMidYMid slice"><defs>
+<filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="b2"><feGaussianBlur stdDeviation="14"/></filter>
+<linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF6FC"/><stop offset="1" stop-color="#CFE9F6"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F9FC"/><stop offset="1" stop-color="#DCEBF4"/></linearGradient></defs>
+<rect width="1200" height="540" fill="url(#w)"/><rect y="540" width="1200" height="260" fill="url(#f)"/><ellipse cx="600" cy="640" rx="300" ry="34" fill="#0B2A4A" opacity=".14" filter="url(#b)"/>
+  <g transform="translate(240 380)">
+  <rect x="0" y="40" width="300" height="190" rx="70" fill="#7FB5DA"/><ellipse cx="150" cy="50" rx="150" ry="40" fill="#BFE0F3"/>
+  <rect x="26" y="214" width="12" height="34" fill="#6B4E3A"/><rect x="262" y="214" width="12" height="34" fill="#6B4E3A"/></g>
+  <g transform="rotate(-12 780 420)"><rect x="660" y="300" width="250" height="250" rx="50" fill="#14B8A6"/><rect x="678" y="316" width="214" height="34" rx="17" fill="#fff" opacity=".3"/></g>
+  <g transform="rotate(8 520 300)"><rect x="440" y="230" width="190" height="170" rx="36" fill="#fff"/></g>
+  <g transform="translate(120 330) scale(0.5)">
+  <ellipse cx="350" cy="292" rx="360" ry="22" fill="#0B2A4A" opacity=".13" filter="url(#b)"/>
+  <rect x="62" y="0" width="576" height="175" rx="52" fill="#5E9CC8"/>
+  <rect x="640" y="250" width="28" height="42" rx="6" fill="#4A3A2E" transform="translate(-60 0)"/>
+  <rect x="64" y="250" width="28" height="42" rx="6" fill="#4A3A2E"/>
+  <rect x="30" y="196" width="640" height="62" rx="20" fill="#5E9CC8"/>
+  <rect x="88" y="108" width="262" height="112" rx="30" fill="#7FB5DA"/>
+  <rect x="350" y="108" width="262" height="112" rx="30" fill="#7FB5DA"/>
+  <rect x="96" y="114" width="246" height="30" rx="15" fill="#BFE0F3" opacity=".5"/>
+  <rect x="358" y="114" width="246" height="30" rx="15" fill="#BFE0F3" opacity=".5"/>
+  <rect x="0" y="68" width="112" height="196" rx="46" fill="#7FB5DA"/>
+  <rect x="588" y="68" width="112" height="196" rx="46" fill="#7FB5DA"/>
+  <rect x="10" y="76" width="34" height="150" rx="17" fill="#BFE0F3" opacity=".45"/>
+  <rect x="598" y="76" width="34" height="150" rx="17" fill="#BFE0F3" opacity=".35"/>
+  <g transform="rotate(-9 190 80)"><rect x="130" y="22" width="130" height="118" rx="26" fill="#F5FBFE"/><rect x="140" y="30" width="110" height="20" rx="10" fill="#fff" opacity=".5"/></g>
+  <g transform="rotate(8 520 84)"><rect x="458" y="30" width="124" height="112" rx="26" fill="#14B8A6"/><rect x="468" y="38" width="104" height="18" rx="9" fill="#fff" opacity=".28"/></g>
+  
+  </g><path transform="translate(1010 220) scale(1.2)" d="M0-22C2-8 8-2 22 0 8 2 2 8 0 22-2 8-8 2-22 0-8-2-2-8 0-22Z" fill="#fff"/><path transform="translate(180 300) scale(0.8)" d="M0-22C2-8 8-2 22 0 8 2 2 8 0 22-2 8-8 2-22 0-8-2-2-8 0-22Z" fill="#2DD4BF"/><path transform="translate(900 120) scale(0.7)" d="M0-22C2-8 8-2 22 0 8 2 2 8 0 22-2 8-8 2-22 0-8-2-2-8 0-22Z" fill="#fff"/></svg>

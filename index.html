@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tapizados Limpios · Limpieza profesional de tapizados (DEMO)</title>
+  <meta name="description" content="Limpieza profesional de sillones, colchones, sillas, alfombras e interiores de vehículos. Versión de demostración.">
+  <meta name="theme-color" content="#0B2A4A">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/img/hero.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="demo-bar" role="note">Versión de demostración · Datos, textos e imágenes de ejemplo</div>
+
+  <header class="header" id="top">
+    <div class="container header__in">
+      <a class="logo" href="#inicio" aria-label="Tapizados Limpios, inicio">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0B2A4A"/><path d="M9 25c0-4 2-6 5-6h12c3 0 5 2 5 6v5H9z" fill="#7FB5DA"/><rect x="6" y="20" width="6" height="10" rx="3" fill="#BFE0F3"/><rect x="28" y="20" width="6" height="10" rx="3" fill="#BFE0F3"/><path d="M28 5l1.6 4 4 1.6-4 1.6-1.6 4-1.6-4-4-1.6 4-1.6z" fill="#2DD4BF"/></svg>
+        <span class="logo__txt"><strong>Tapizados</strong> Limpios</span>
+      </a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#trabajos">Trabajos realizados</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <a class="btn btn--wa nav__cta" data-wa href="#" target="_blank" rel="noopener">
+          <svg class="ico" data-icon="whatsapp"></svg> Pedir presupuesto
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio">
+      <img class="hero__img" src="assets/img/hero.svg" alt="Sillón limpio en un living luminoso (imagen ilustrativa)" fetchpriority="high">
+      <div class="container hero__in">
+        <p class="eyebrow reveal">Limpieza profesional de tapizados</p>
+        <h1 class="reveal">Devolvemos la frescura y limpieza a tus espacios</h1>
+        <p class="hero__sub reveal">Servicio profesional de limpieza de tapizados para que tus sillones, colchones y muebles vuelvan a lucir como nuevos.</p>
+        <div class="hero__btns reveal">
+          <a class="btn btn--primary" data-wa href="#" target="_blank" rel="noopener">Solicitar presupuesto</a>
+          <a class="btn btn--ghost" href="#servicios">Conocer nuestros servicios</a>
+        </div>
+        <ul class="hero__chips reveal">
+          <li>Sillones</li><li>Colchones</li><li>Alfombras</li><li>Vehículos</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <header class="sec-head reveal"><p class="eyebrow">Servicios</p><h2>Cuidamos cada superficie</h2><p>Elegí el servicio que necesitás. Las imágenes son ilustrativas.</p></header>
+        <div class="grid grid--services" id="services"></div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="beneficios">
+      <div class="container">
+        <header class="sec-head reveal"><p class="eyebrow">Por qué elegirnos</p><h2>Limpieza que se nota</h2></header>
+        <div class="grid grid--benefits" id="benefits"></div>
+      </div>
+    </section>
+
+    <section class="section" id="trabajos">
+      <div class="container">
+        <header class="sec-head reveal"><p class="eyebrow">Trabajos realizados</p><h2>Antes y después</h2>
+          <p>Deslizá para comparar. <strong>Imágenes ilustrativas: no son trabajos reales del negocio.</strong></p></header>
+        <div class="grid grid--compare" id="compare"></div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="nosotros">
+      <div class="container about">
+        <div class="about__img reveal"><img src="assets/img/nosotros.svg" alt="Ilustración demostrativa de muebles limpios" loading="lazy" width="1200" height="800"></div>
+        <div class="about__txt reveal">
+          <p class="eyebrow">Nosotros</p>
+          <h2 id="about-title"></h2>
+          <div id="about-text"></div>
+          <ul class="ticks" id="about-points"></ul>
+          <p class="note">Texto de presentación ficticio, pendiente de reemplazo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="opiniones">
+      <div class="container">
+        <header class="sec-head reveal"><p class="eyebrow">Opiniones</p><h2>Lo que dicen los clientes</h2>
+          <p><strong>Ejemplos demostrativos:</strong> se reemplazarán por opiniones reales.</p></header>
+        <div class="grid grid--testi" id="testimonials"></div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="faq">
+      <div class="container container--narrow">
+        <header class="sec-head reveal"><p class="eyebrow">Preguntas frecuentes</p><h2>Resolvemos tus dudas</h2></header>
+        <div class="faq" id="faqs"></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container contact__in">
+        <div class="contact__info reveal">
+          <p class="eyebrow eyebrow--light">Contacto</p>
+          <h2>Pedí tu presupuesto sin compromiso</h2>
+          <p>Enviános fotos por WhatsApp y te respondemos a la brevedad.</p>
+          <a class="btn btn--wa" data-wa href="#" target="_blank" rel="noopener"><svg class="ico" data-icon="whatsapp"></svg> Escribir por WhatsApp</a>
+          <ul class="info">
+            <li><svg class="ico" data-icon="phone"></svg><span><small>Teléfono (demo)</small><a data-bind="phone" data-href="tel"></a></span></li>
+            <li><svg class="ico" data-icon="mail"></svg><span><small>Correo (demo)</small><a data-bind="email" data-href="mailto"></a></span></li>
+            <li><svg class="ico" data-icon="pin"></svg><span><small>Cobertura (ejemplo)</small><b data-bind="area"></b></span></li>
+            <li><svg class="ico" data-icon="clock"></svg><span><small>Horarios (ejemplo)</small><b data-bind="hours"></b></span></li>
+          </ul>
+        </div>
+        <form class="form reveal" id="form" novalidate>
+          <p class="form__demo">Formulario de demostración: aún no envía información.</p>
+          <label>Nombre<input name="nombre" autocomplete="name" required></label>
+          <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required></label>
+          <label>Servicio
+            <select name="servicio" id="f-service"></select>
+          </label>
+          <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Contanos qué querés limpiar"></textarea></label>
+          <button class="btn btn--primary" type="submit">Solicitar presupuesto</button>
+          <p class="form__msg" id="form-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__in">
+      <div>
+        <a class="logo logo--light" href="#inicio"><span class="logo__txt"><strong>Tapizados</strong> Limpios</span></a>
+        <p>Limpieza profesional de tapizados. Versión de demostración.</p>
+        <div class="social" id="social"></div>
+        <p class="small">Redes sociales ficticias (demo).</p>
+      </div>
+      <nav aria-label="Pie de página"><h3>Navegación</h3>
+        <ul><li><a href="#inicio">Inicio</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#trabajos">Trabajos realizados</a></li><li><a href="#contacto">Contacto</a></li></ul>
+      </nav>
+      <div><h3>Contacto (demo)</h3>
+        <ul><li data-bind="phone"></li><li data-bind="email"></li><li data-bind="area"></li></ul>
+      </div>
+    </div>
+    <div class="footer__bar">© <span id="year"></span> Tapizados Limpios · Sitio de demostración, no publicado</div>
+  </footer>
+
+  <a class="wa-float" data-wa href="#" target="_blank" rel="noopener" aria-label="Solicitar presupuesto por WhatsApp"><svg class="ico" data-icon="whatsapp"></svg></a>
+
+  <noscript><p style="padding:1rem;text-align:center">Activá JavaScript para ver los servicios y el contenido dinámico.</p></noscript>
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

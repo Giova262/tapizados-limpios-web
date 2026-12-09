@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Ilustración demostrativa de colchón (después)" preserveAspectRatio="xMidYMid slice"><defs>
+<filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+<filter id="b2"><feGaussianBlur stdDeviation="14"/></filter>
+<linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EAF6FC"/><stop offset="1" stop-color="#CFE9F6"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F9FC"/><stop offset="1" stop-color="#DCEBF4"/></linearGradient></defs>
+<rect width="1200" height="330" fill="url(#w)"/><rect y="330" width="1200" height="470" fill="url(#f)"/>
+  <ellipse cx="620" cy="640" rx="470" ry="42" fill="#0B2A4A" opacity=".14" filter="url(#b)"/>
+  <polygon points="190,390 790,300 1030,430 420,535" fill="#FFFFFF"/>
+  <polygon points="420,535 1030,430 1030,490 420,600" fill="#DCEEF8"/>
+  <polygon points="190,390 420,535 420,600 190,455" fill="#BFE0F3"/>
+  <g stroke="#A9D2EA" stroke-width="3" opacity=".7" fill="none">
+   <path d="M290 405 L520 520 M390 392 L620 507 M490 378 L720 493 M590 365 L820 480 M690 352 L920 467"/></g>
+  <g fill="#8FC6E6"></g>
+  <path d="M640 520 L1030 455" stroke="#8FC6E6" stroke-width="3" opacity=".6"/>
+  <g transform="rotate(-9 520 400)"><rect x="410" y="350" width="240" height="90" rx="40" fill="#fff"/><rect x="430" y="358" width="200" height="20" rx="10" fill="#fff" opacity=".6"/></g>
+  <rect x="150" y="598" width="40" height="40" rx="6" fill="#4A3A2E" transform="translate(270 0)"/>
+  <rect x="990" y="488" width="36" height="46" rx="6" fill="#4A3A2E" transform="translate(-6 0)"/>
+  <path transform="translate(300 300) scale(1.2)" d="M0-22C2-8 8-2 22 0 8 2 2 8 0 22-2 8-8 2-22 0-8-2-2-8 0-22Z" fill="#fff"/><path transform="translate(960 360) scale(1)" d="M0-22C2-8 8-2 22 0 8 2 2 8 0 22-2 8-8 2-22 0-8-2-2-8 0-22Z" fill="#2DD4BF"/><path transform="translate(800 240) scale(0.8)" d="M0-22C2-8 8-2 22 0 8 2 2 8 0 22-2 8-8 2-22 0-8-2-2-8 0-22Z" fill="#fff"/></svg>
